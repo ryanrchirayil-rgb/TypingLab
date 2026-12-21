@@ -1,0 +1,21 @@
+*{box-sizing:border-box}
+body{margin:0;background:#0b1020;color:#e8eaf6;font:16px/1.6 'DM Sans',sans-serif}
+h1,h2,.logo{font-family:'Space Grotesk',sans-serif;line-height:1.2}
+h1{font-size:clamp(2rem,6vw,3.4rem)}
+a{color:#4fd9e8}
+header,main,footer{max-width:900px;margin:auto;padding:16px}
+header,nav,footer,.row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+header{justify-content:space-between}
+.logo{font-size:1.4rem;text-decoration:none;color:#fff}
+nav a.active{color:#a99cff}
+.card{background:#151c34;border-radius:16px;padding:20px;box-shadow:0 12px 30px #0006}
+button,select,textarea{font:inherit;color:inherit;background:#222b4d;border:1px solid #3b477a;border-radius:8px;padding:8px 14px}
+button{cursor:pointer;transition:background .2s}
+button:hover,button.on{background:#5a49e0}
+:focus-visible{outline:2px solid #4fd9e8}
+.stats{margin:16px 0;color:#4fd9e8}
+.passage{font-size:1.25rem;line-height:2;overflow-wrap:anywhere;max-height:12em;overflow:auto}
+.ok{color:#6ee7a8}.bad{background:#8b2947}.cur{border-bottom:3px solid #4fd9e8}
+textarea{width:100%;margin-bottom:12px}
+footer{margin-top:40px;border-top:1px solid #2a345c}
+@media(max-width:390px){.card{padding:12px}}
